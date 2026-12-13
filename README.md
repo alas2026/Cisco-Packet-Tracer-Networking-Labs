@@ -97,16 +97,15 @@ The screenshots below provide a visual look at selected Cisco Packet Tracer acti
 
 ---
 
-## Enterprise Network Design Project
+## Enterprise Network Capstone
 
-In addition to the 13 individual labs, this repository now includes a documented enterprise LAN design project. It covers department VLANs, router-on-a-stick inter-VLAN routing, DHCPv4, SSH administration, switch port security, and a verification checklist.
+This project brings the concepts from my 13 existing Packet Tracer labs into one integrated enterprise network design. The original `.pka` activities remain unchanged and are mapped to the capstone components.
 
-- [Enterprise Network Project Guide](enterprise-network/README.md)
-- [Router configuration template](enterprise-network/router-config.txt)
-- [Switch configuration template](enterprise-network/switch-config.txt)
-- [Verification checklist](enterprise-network/verification-checklist.md)
+- [Enterprise Network Capstone Guide](enterprise-network/README.md)
+- [Mapping of all 13 original labs](enterprise-network/lab-integration-map.md)
+- [Capstone verification checklist](enterprise-network/verification-checklist.md)
 
-**Note:** These are design and configuration templates. The Packet Tracer topology has not yet been built or tested. The completed `.pkt` file and screenshots should be added after practical verification.
+**Status:** Integration plan documented. The combined `.pkt` topology still needs to be built and tested in Cisco Packet Tracer before it can be presented as a completed simulation.
 
 ---
 
