@@ -1,65 +1,51 @@
-# Enterprise Network Design and Configuration
+# Enterprise Network Capstone
 
-**Project type:** Cisco Packet Tracer enterprise LAN simulation  
-**Status:** Design and configuration templates — Packet Tracer build and testing still required.
+**Project type:** Integrated Cisco Packet Tracer network design based on the 13 practical labs in this repository.  
+**Status:** Integration plan and documentation. The final combined topology still needs to be built and tested in Cisco Packet Tracer.
 
-## Project objective
+## Objective
 
-Design a small enterprise network that separates departments using VLANs, provides inter-VLAN communication, assigns IPv4 addresses automatically, and supports secure network-device administration.
+Bring the networking skills demonstrated in the existing 13 Packet Tracer activities together into one coherent enterprise-style network. The individual lab files remain the source of the original configurations and are not replaced or modified by this capstone.
 
-## Proposed topology
+## Design approach
 
-- 1 Cisco router for router-on-a-stick inter-VLAN routing and DHCP.
-- 1 Cisco access switch.
-- 3 department VLANs plus a management VLAN.
-- End devices for Administration, Finance, and IT.
-- An 802.1Q trunk between the router and switch.
+The capstone uses a hierarchical enterprise LAN as its organizing design:
 
-## VLAN and IPv4 plan
+- **Access layer:** endpoint connectivity, VLAN membership, and switch security.
+- **Distribution / Layer 3 layer:** inter-VLAN routing, Layer 3 switching, redundancy, and resilient switch links.
+- **Network services and management:** DHCPv4 and secure SSH administration.
+- **Resilience and operations:** STP loop prevention, EtherChannel, HSRP, and structured troubleshooting.
 
-| VLAN | Department | Network | Default gateway |
-|---:|---|---|---|
-| 10 | Administration | 192.168.10.0/24 | 192.168.10.1 |
-| 20 | Finance | 192.168.20.0/24 | 192.168.20.1 |
-| 30 | IT | 192.168.30.0/24 | 192.168.30.1 |
-| 99 | Management | 192.168.99.0/24 | 192.168.99.1 |
+The exact device models, interface numbers, VLAN IDs, IP subnets, port assignments, and commands must be taken from the configurations in the original activities. They are intentionally not guessed in this document.
 
-## Suggested switch port allocation
+## How the 13 labs contribute
 
-Adjust the interface numbers to match the Packet Tracer switch model you choose.
+See [Lab Integration Map](lab-integration-map.md) for the mapping from each original activity file to its role in the capstone.
 
-| Switch ports | VLAN | Purpose |
-|---|---:|---|
-| Fa0/1–Fa0/5 | 10 | Administration devices |
-| Fa0/6–Fa0/10 | 20 | Finance devices |
-| Fa0/11–Fa0/15 | 30 | IT devices |
-| Fa0/16 | 99 | Management workstation (optional) |
-| Gi0/1 | Trunk | Router connection |
+## Proposed build sequence
 
-## Configuration files
+1. Review the original VLAN and router-interface activities; record the actual VLANs, addressing, and interface details.
+2. Build the access layer and apply the VLAN and switch-security configurations from the relevant activities.
+3. Add the Layer 3 switching and/or router-on-a-stick design used in the original inter-VLAN routing activities. Choose a consistent routing architecture for the final topology rather than blindly combining two alternatives.
+4. Add DHCPv4 using the actual pools and gateway addressing from the existing DHCP activities.
+5. Add redundant links and EtherChannel using the configurations from the EtherChannel activity.
+6. Apply STP settings and verify the intended loop-free forwarding topology.
+7. Add HSRP where the existing activity supports a redundant default gateway design.
+8. Configure SSH for secure device administration.
+9. Run the verification checklist and capture evidence from the completed simulation.
 
-- [Router configuration](router-config.txt)
-- [Switch configuration](switch-config.txt)
-- [Verification checklist](verification-checklist.md)
+## Important integration note
 
-## Build instructions
+Some labs demonstrate alternative ways to achieve a similar outcome (for example, router-on-a-stick and Layer 3 switching). The capstone should make a deliberate design choice about where inter-VLAN routing occurs. Their concepts can both be documented, but the final topology must avoid conflicting duplicate gateways or overlapping addressing.
 
-1. Open Cisco Packet Tracer and create the proposed topology.
-2. Connect the router to the switch using the selected Gigabit Ethernet interfaces.
-3. Configure the router interface and subinterfaces using `router-config.txt`.
-4. Create VLANs, assign access ports, and configure the trunk using `switch-config.txt`.
-5. Add end devices to the appropriate access ports and set them to obtain IPv4 addresses through DHCP.
-6. Run the tests in [verification-checklist.md](verification-checklist.md).
-7. Save the completed Packet Tracer project as `enterprise-network-design.pkt` and add screenshots of your own tested topology and results.
+## Deliverables
 
-## Important interface note
+- A combined Cisco Packet Tracer project, saved as `enterprise-network-capstone.pkt`.
+- A topology screenshot with device names and link connections visible.
+- A completed addressing and VLAN table based on the original labs.
+- Verification screenshots for VLANs, trunks, routing, DHCP, EtherChannel, STP, HSRP (if included), SSH, and security.
+- A short troubleshooting record describing faults introduced and how they were resolved.
 
-The example configuration assumes the router connects through `GigabitEthernet0/0` and the switch trunk uses `GigabitEthernet0/1`. Packet Tracer device models may use different interface names. Check your selected devices and adjust the commands before applying them.
+## Current verification status
 
-## Security and scope
-
-The sample uses SSH for device administration, access-port security, and basic unused-port shutdown guidance. It is a learning simulation, not a production-ready enterprise security design. Replace the example local password before using the configuration, and do not commit real credentials to GitHub.
-
-## Evidence
-
-Screenshots and the completed `.pkt` file should be added after you build and test the topology in Cisco Packet Tracer. No Packet Tracer simulation has been run or verified as part of publishing these documentation files.
+The repository contains the 13 original Packet Tracer activity files. This capstone guide maps their subject areas into a single project plan; it does **not** claim that a combined simulation has already been created or tested. The final `.pkt` file and screenshots should only be added after you build and verify them in Cisco Packet Tracer.
