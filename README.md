@@ -97,6 +97,19 @@ The screenshots below provide a visual look at selected Cisco Packet Tracer acti
 
 ---
 
+## Enterprise Network Design Project
+
+In addition to the 13 individual labs, this repository now includes a documented enterprise LAN design project. It covers department VLANs, router-on-a-stick inter-VLAN routing, DHCPv4, SSH administration, switch port security, and a verification checklist.
+
+- [Enterprise Network Project Guide](enterprise-network/README.md)
+- [Router configuration template](enterprise-network/router-config.txt)
+- [Switch configuration template](enterprise-network/switch-config.txt)
+- [Verification checklist](enterprise-network/verification-checklist.md)
+
+**Note:** These are design and configuration templates. The Packet Tracer topology has not yet been built or tested. The completed `.pkt` file and screenshots should be added after practical verification.
+
+---
+
 ## About This Repository
 
 These labs are part of my practical learning and professional development in **ICT, Networking, and Cybersecurity**. They provide examples of my work with Cisco Packet Tracer and my ongoing development toward IT Support, Network Administration, and Network Engineering roles.
