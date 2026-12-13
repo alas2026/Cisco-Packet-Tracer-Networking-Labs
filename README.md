@@ -4,89 +4,84 @@
 
 Welcome to my **Cisco Packet Tracer Networking Labs** repository. This repository contains 13 practical networking labs that I personally configured using Cisco Packet Tracer.
 
-The projects demonstrate my hands-on knowledge of networking concepts, network configuration, troubleshooting, and practical CCNA-related technologies.
-
-My goal is to strengthen my networking skills through practical implementation and document my technical development in network engineering.
+The labs demonstrate hands-on practice with network configuration, routing and switching, network security, redundancy, and troubleshooting. They form part of my continued development in networking and CCNA-related technologies.
 
 ## Objectives
 
 - Develop practical Cisco networking and configuration skills.
 - Apply networking concepts in simulated environments.
-- Understand routing and switching operations.
-- Configure and troubleshoot network devices.
-- Demonstrate practical knowledge of CCNA-related topics.
-- Build a professional networking portfolio.
+- Configure and troubleshoot routers and switches.
+- Practise VLANs, DHCP, EtherChannel, and inter-VLAN routing.
+- Explore network availability and switch security.
+- Document practical work as part of my networking portfolio.
 
 ## Technologies and Tools
 
-- **Cisco Packet Tracer**
-- Cisco Routers
-- Cisco Switches
-- IPv4 Addressing
-- Subnetting
-- VLAN Configuration
-- Routing and Switching
-- DHCP
-- Network Troubleshooting
-
-*The technologies listed above are areas covered by the repository where applicable; individual lab details will identify the actual configurations.*
+- Cisco Packet Tracer
+- Cisco routers and switches
+- VLANs and inter-VLAN routing
+- DHCPv4
+- EtherChannel
+- Spanning Tree Protocol (STP)
+- Hot Standby Router Protocol (HSRP)
+- Secure Shell (SSH)
+- Layer 3 switching
+- Network troubleshooting and switch security
 
 ## Practical Labs
 
-This repository contains 13 practical labs.
+The following Packet Tracer activity files are available in this repository. Select a lab name to view or download its `.pka` file.
 
-| No. | Lab | Description |
-|---|---|---|
-| 01 | Lab 01 | Network configuration and implementation |
-| 02 | Lab 02 | Network topology and connectivity |
-| 03 | Lab 03 | Router configuration |
-| 04 | Lab 04 | Switch configuration |
-| 05 | Lab 05 | IP addressing and subnetting |
-| 06 | Lab 06 | VLAN configuration |
-| 07 | Lab 07 | Routing configuration |
-| 08 | Lab 08 | DHCP configuration |
-| 09 | Lab 09 | Network connectivity testing |
-| 10 | Lab 10 | Network troubleshooting |
-| 11 | Lab 11 | Inter-network communication |
-| 12 | Lab 12 | Advanced networking practice |
-| 13 | Lab 13 | Additional practical networking exercise |
-
-*Replace these sample descriptions with the actual titles of your 13 labs.*
+| No. | Lab | Main topic |
+|---:|---|---|
+| 01 | [Configure DHCPv4](configure-dhcpv4.pka) | DHCPv4 configuration |
+| 02 | [Configure EtherChannel](configure-etherchannel.pka) | Link aggregation |
+| 03 | [Configure Layer 3 Switching and Inter-VLAN Routing](configure-layer-3-switching-and-inter-vlan-routing.pka) | Layer 3 switching and inter-VLAN routing |
+| 04 | [Configure Router Interfaces](configure-router-interfaces.pka) | Router interface configuration |
+| 05 | [Configure Router-on-a-Stick Inter-VLAN Routing](configure-router-on-a-stick-inter-vlan-routing.pka) | Router-on-a-stick and inter-VLAN routing |
+| 06 | [Configure SSH](configure-ssh.pka) | Secure remote device access |
+| 07 | [HSRP Configuration Guide](hsrp-configuration-guide.pka) | Gateway redundancy with HSRP |
+| 08 | [Implement DHCPv4](implement-dhcpv4.pka) | DHCPv4 implementation |
+| 09 | [Investigate STP Loop Prevention](investigate-stp-loop-prevention.pka) | Spanning Tree Protocol |
+| 10 | [Switch Security Configuration](switch-security-configuration.pka) | Switch security |
+| 11 | [Troubleshoot EtherChannel](troubleshoot-etherchannel.pka) | EtherChannel troubleshooting |
+| 12 | [Troubleshoot Inter-VLAN Routing](troubleshoot-inter-vlan-routing.pka) | Inter-VLAN routing troubleshooting |
+| 13 | [VLAN Configuration](vlan-configuration.pka) | VLAN configuration |
 
 ## How to Use the Labs
 
-1. Open the repository.
-2. Select the lab folder you want to explore.
-3. Download the Packet Tracer `.pkt` or `.pka` file.
-4. Open the file using Cisco Packet Tracer.
-5. Examine the network topology and configurations.
-6. Test connectivity and explore the implementation.
+1. Open the lab link in the table above.
+2. Download the `.pka` file from GitHub.
+3. Open the file in Cisco Packet Tracer.
+4. Explore the topology and review the activity instructions.
+5. Complete the configuration or troubleshooting tasks in Packet Tracer.
 
-## Skills Demonstrated
+*These are Packet Tracer activity files. Use a compatible version of Cisco Packet Tracer to open them.*
 
-- Network design and topology development
+## Skills Practised
+
 - Cisco router and switch configuration
-- IP addressing and subnetting
-- VLAN implementation
-- Routing and switching fundamentals
-- Network troubleshooting
-- Practical problem-solving
+- VLAN configuration and inter-VLAN routing
+- DHCPv4 configuration and implementation
+- EtherChannel configuration and troubleshooting
+- Layer 3 switching
+- HSRP gateway redundancy
+- SSH configuration for secure remote access
+- STP loop-prevention concepts
+- Switch security
+- Network troubleshooting and problem-solving
 
 ## About This Repository
 
-These labs are part of my continuous professional development in **ICT, Networking, and Cybersecurity**.
-
-They demonstrate my commitment to practical learning and developing the technical skills required for IT Support, Network Administration, and Network Engineering.
+These labs are part of my practical learning and professional development in **ICT, Networking, and Cybersecurity**. They provide examples of my work with Cisco Packet Tracer and my ongoing development toward IT Support, Network Administration, and Network Engineering roles.
 
 ## Author
 
-**Alagie Bah**
-
+**Alagie Bah**  
 ICT | Networking | Cybersecurity
 
-GitHub: [@alas2026](https://github.com/alas2026)
-
-Portfolio: [Alagie Bah – ICT, Networking & Cybersecurity](https://alagie-bah-portfolio.vercel.app/)
+- GitHub: [@alas2026](https://github.com/alas2026)
+- Portfolio: [Alagie Bah – ICT, Networking & Cybersecurity](https://alagie-bah-portfolio.vercel.app/)
 
 ---
 
