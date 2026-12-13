@@ -83,6 +83,14 @@ ICT | Networking | Cybersecurity
 - GitHub: [@alas2026](https://github.com/alas2026)
 - Portfolio: [Alagie Bah – ICT, Networking & Cybersecurity](https://alagie-bah-portfolio.vercel.app/)
 
+  
+- <img width="1366" height="768" alt="Screenshot_2026-12-13_08-59-15" src="https://github.com/user-attachments/assets/b0c84c3f-8609-44f7-81db-4f354eebcc5a" />
+<img width="1366" height="768" alt="Screenshot_2026-12-13_08-58-10" src="https://github.com/user-attachments/assets/d8e9cc94-b8fc-4668-a466-86e9360196e8" />
+<img width="1366" height="768" alt="Screenshot_2026-12-13_08-55-43" src="https://github.com/user-attachments/assets/cff089e8-8bed-4d39-ae66-9e67be1f8024" />
+<img width="1366" height="768" alt="Screenshot_2026-12-13_08-52-35" src="https://github.com/user-attachments/assets/be37a3ea-7104-4202-88fa-13867bcf6f6c" />
+<img width="1366" height="768" alt="Screenshot_2026-12-13_08-50-56" src="https://github.com/user-attachments/assets/2d1fe625-1605-4c91-8f07-7f9e9a11c7f6" />
+
+
 ---
 
 *Building Secure Networks. Solving Technical Problems. Creating Digital Solutions.*
