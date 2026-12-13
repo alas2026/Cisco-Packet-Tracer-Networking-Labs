@@ -1,0 +1,100 @@
+! Enterprise LAN - Access switch configuration
+! Example assumes Gi0/1 is the router trunk.
+! Adjust ports to match the selected Packet Tracer switch.
+
+enable
+configure terminal
+hostname SW1
+no ip domain-lookup
+service password-encryption
+ip domain-name enterprise.local
+
+! Create department and management VLANs.
+vlan 10
+ name ADMINISTRATION
+exit
+vlan 20
+ name FINANCE
+exit
+vlan 30
+ name IT
+exit
+vlan 99
+ name MANAGEMENT
+exit
+
+! Administration endpoints.
+interface range FastEthernet0/1-5
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+ switchport port-security
+ switchport port-security maximum 2
+ switchport port-security mac-address sticky
+ switchport port-security violation restrict
+exit
+
+! Finance endpoints.
+interface range FastEthernet0/6-10
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+ switchport port-security
+ switchport port-security maximum 2
+ switchport port-security mac-address sticky
+ switchport port-security violation restrict
+exit
+
+! IT endpoints.
+interface range FastEthernet0/11-15
+ switchport mode access
+ switchport access vlan 30
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+ switchport port-security
+ switchport port-security maximum 2
+ switchport port-security mac-address sticky
+ switchport port-security violation restrict
+exit
+
+! Optional management workstation.
+interface FastEthernet0/16
+ switchport mode access
+ switchport access vlan 99
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+exit
+
+! Trunk to router - adjust if your switch uses another interface.
+interface GigabitEthernet0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,99
+ no shutdown
+exit
+
+! Switch management SVI.
+interface vlan 99
+ ip address 192.168.99.2 255.255.255.0
+ no shutdown
+exit
+ip default-gateway 192.168.99.1
+
+! Secure remote management with SSH.
+username netadmin privilege 15 secret CHANGE_THIS_LOCAL_SECRET
+crypto key generate rsa modulus 1024
+ip ssh version 2
+line vty 0 4
+ login local
+ transport input ssh
+ exec-timeout 10 0
+exit
+
+! Disable unused access ports after confirming they are not connected.
+interface range FastEthernet0/17-24
+ shutdown
+exit
+
+end
+copy running-config startup-config
